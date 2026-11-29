@@ -1,0 +1,25 @@
+.mensagem {
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--raio);
+  border: 1px solid transparent;
+  margin-bottom: var(--espaco);
+  font-size: 0.95rem;
+}
+
+.erro {
+  background: #fdecec;
+  border-color: #f3b8b8;
+  color: #8e1c1c;
+}
+
+.sucesso {
+  background: #e7f5ea;
+  border-color: #b4dcbc;
+  color: #1f6b30;
+}
+
+.info {
+  background: #e8f1fb;
+  border-color: #b9d3ef;
+  color: #1c4e80;
+}

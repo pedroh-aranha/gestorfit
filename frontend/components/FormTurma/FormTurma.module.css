@@ -1,0 +1,55 @@
+.formulario {
+  max-width: 640px;
+  padding: 1.5rem;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+}
+
+/* campos lado a lado no computador; empilham no celular */
+.linha {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  gap: 0 var(--espaco);
+}
+
+.dias {
+  border: none;
+  margin-bottom: var(--espaco);
+}
+
+.dias legend {
+  font-weight: bold;
+  margin-bottom: 0.35rem;
+}
+
+.opcoesDias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.dia,
+.diaMarcado {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: 999px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.diaMarcado {
+  border-color: var(--cor-principal);
+  background: #fff0e6;
+  font-weight: bold;
+}
+
+.erro {
+  display: block;
+  margin-top: 0.35rem;
+  color: var(--cor-perigo);
+  font-size: 0.9rem;
+}
