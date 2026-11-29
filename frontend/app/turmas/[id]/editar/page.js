@@ -8,7 +8,6 @@ import Mensagem from "@/components/Mensagem/Mensagem";
 import RotaProtegida from "@/components/RotaProtegida/RotaProtegida";
 import { atualizarTurma, buscarTurma, listarModalidades } from "@/lib/banco";
 
-// Rota "/turmas/[id]/editar": o MESMO formulário, agora começando preenchido.
 export default function EditarTurma() {
   const { id } = useParams();
   const router = useRouter();
@@ -23,7 +22,7 @@ export default function EditarTurma() {
         setTurma(encontrada);
         setModalidades(lista);
       })
-      .catch((e) => setErro(e.message)) // 404: "Turma não encontrada."
+      .catch((e) => setErro(e.message)) 
       .finally(() => setCarregando(false));
   }, [id]);
 
@@ -37,7 +36,6 @@ export default function EditarTurma() {
       <h1>Editar turma</h1>
       {carregando && <Carregando />}
       <Mensagem tipo="erro">{erro}</Mensagem>
-      {/* o formulário só aparece depois que a turma chegou: ele usa turmaInicial uma vez */}
       {turma && (
         <FormTurma modalidades={modalidades} turmaInicial={turma} aoSalvar={salvar} />
       )}

@@ -1,128 +1,81 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  height: 100%;
+  padding: 1rem;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-top: 4px solid var(--cor-sucesso);
+  border-radius: var(--raio);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
 
-  .turma {
-    display: flex;
-    flex-direction: column;
-    gap: 0.4rem;
-    background: #ffffff;
-    border: 1px solid #e2e2e2;
-    border-top: 4px solid #4caf50;
-    border-radius: 10px;
-    padding: 1rem;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
-    transition: transform 0.15s, box-shadow 0.15s;
-  }
-  
-  .turma:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
-  }
-  
-  .turma h3 {
-    margin: 0;
-    font-size: 1.1rem;
-  }
-  
-  .turma p {
-    margin: 0;
-    font-size: 0.95rem;
-    color: #555;
-  }
-  
-  .status {
-    align-self: flex-start;
-    margin-top: 0.4rem;
-    padding: 0.2rem 0.7rem;
-    border-radius: 999px;
-    font-size: 0.8rem;
-    font-weight: bold;
-  }
-  
- /* card com vaga: verde */
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+.modalidade {
+  align-self: flex-start;
+  font-size: 0.78rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cor-principal-escura);
+}
+
+.titulo {
+  font-size: 1.15rem;
+}
+
+.info {
+  color: var(--cor-texto-suave);
+  font-size: 0.95rem;
+}
+
+.rodape {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 0.4rem;
+}
+
+.vagas {
+  font-weight: bold;
+}
+
+.selo {
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+/* com vagas: verde */
 .comVaga {
-    border-top-color: #4caf50;
-  }
-  
-  .comVaga .status {
-    background: #e2f1e3;
-    color: #2e7d32;
-  }
-  
-  /* card sem vaga: vermelho */
-  .semVaga {
-    border-top-color: #e53935;
-  }
-  
-  .semVaga .status {
-    background: #fde3e1;
-    color: #c62828;
-  }
-  
-  @media (min-width: 700px) {
-    .lista {
-      grid-template-columns: repeat(2, 1fr);
-    }
-  }
-  
-  @media (min-width: 1000px) {
-    .lista {
-      grid-template-columns: repeat(3, 1fr);
-    }
-  }
-  
-  .turma {
-    display: flex;
-    flex-direction: column;
-    gap: 0.4rem;
-    background: #ffffff;
-    border: 1px solid #e2e2e2;
-    border-top: 4px solid #4caf50;
-    border-radius: 10px;
-    padding: 1rem;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
-    transition: transform 0.15s, box-shadow 0.15s;
-  }
-  
-  .turma:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
-  }
-  
-  .turma h3 {
-    margin: 0;
-    font-size: 1.1rem;
-  }
-  
-  .turma p {
-    margin: 0;
-    font-size: 0.95rem;
-    color: #555;
-  }
-  
-  .status {
-    align-self: flex-start;
-    margin-top: 0.4rem;
-    padding: 0.2rem 0.7rem;
-    border-radius: 999px;
-    font-size: 0.8rem;
-    font-weight: bold;
-  }
-  
- /* card com vaga: verde */
-.comVaga {
-    border-top-color: #4caf50;
-  }
-  
-  .comVaga .status {
-    background: #e2f1e3;
-    color: #2e7d32;
-  }
-  
-  /* card sem vaga: vermelho */
-  .semVaga {
-    border-top-color: #e53935;
-  }
-  
-  .semVaga .status {
-    background: #fde3e1;
-    color: #c62828;
-  }
+  border-top-color: var(--cor-sucesso);
+}
+
+/* últimas vagas: laranja */
+.ultimas {
+  border-top-color: var(--cor-principal);
+}
+
+.ultimas .selo {
+  background: #fff0e6;
+  color: #a3400a;
+}
+
+/* sem vagas: vermelho */
+.semVaga {
+  border-top-color: var(--cor-perigo);
+}
+
+.semVaga .selo {
+  background: #fdecec;
+  color: #8e1c1c;
+}

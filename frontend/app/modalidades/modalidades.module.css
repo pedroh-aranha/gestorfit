@@ -1,0 +1,28 @@
+.lista {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+
+.item {
+  padding: 0.5rem 1rem;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+.form {
+  max-width: 420px;
+  padding: 1.5rem;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+}
+
+.form h2 {
+  font-size: 1.2rem;
+  margin-bottom: var(--espaco);
+}

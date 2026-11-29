@@ -1,22 +1,13 @@
+import CardTurma from "@/components/CardTurma/CardTurma";
 import styles from "./ListaTurmas.module.css";
-import CardTurma from "../CardTurma/CardTurma";
 
-export default function ListaTurmas({ turmas, modalidades }) {
+// Só mostra a grade de cards. A lista (já filtrada) vem da página.
+export default function ListaTurmas({ turmas }) {
   return (
     <ul className={styles.lista}>
-      {turmas.map((turma) => {
-        const modalidade = modalidades.find(
-          (m) => m.id === turma.modalidadeId
-        );
-
-        return (
-          <CardTurma
-            key={turma.id}
-            turma={turma}
-            nomeModalidade={modalidade ? modalidade.nome : "Sem modalidade"}
-          />
-        );
-      })}
+      {turmas.map((turma) => (
+        <CardTurma key={turma.id} turma={turma} />
+      ))}
     </ul>
   );
 }

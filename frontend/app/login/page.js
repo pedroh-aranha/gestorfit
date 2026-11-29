@@ -21,11 +21,15 @@ export default function Login() {
   const enviar = async (event) => {
     event.preventDefault();
     setErro("");
+    if (email.trim() === "" || senha === "") {
+      setErro("Preencha e-mail e senha.");
+      return;
+    }
     setEnviando(true);
     try {
       const resposta = await fazerLogin({ email, senha }); // { token, nome }
-      entrar(resposta.token, resposta.nome); // guarda a sessão
-      router.replace("/");
+      entrar(resposta.token, resposta.nome); // guarda a sessão e avisa o cabeçalho
+      router.replace("/"); // replace: o "voltar" não cai de novo no login
     } catch (e) {
       setErro(e.message); // 400 ou 401
       setEnviando(false);
@@ -40,25 +44,32 @@ export default function Login() {
         rotulo="E-mail"
         id="email"
         type="email"
+        autoComplete="email"
         value={email}
         onChange={(e) => setEmail(e.target.value)}
       />
-       <div className={styles.campoSenha}>
+      <div className={styles.campoSenha}>
         <Campo
           rotulo="Senha"
           id="senha"
           name="senha"
           type={mostrarSenha ? "text" : "password"}
+          autoComplete="current-password"
           value={senha}
-          onChange={(e) => setSenha(e.target.value)}/>
+          onChange={(e) => setSenha(e.target.value)}
+        />
         <button
           type="button"
           className={styles.botaoOlho}
-          onClick={() => setMostrarSenha((prev) => !prev)}
-          aria-label={mostrarSenha ? "Ocultar senha" : "Mostrar senha"}>
+          onClick={() => setMostrarSenha((anterior) => !anterior)}
+          aria-label={mostrarSenha ? "Ocultar senha" : "Mostrar senha"}
+        >
           {mostrarSenha ? "Ocultar" : "Mostrar"}
         </button>
-        </div>
+      </div>
+      <Botao type="submit" disabled={enviando}>
+        {enviando ? "Entrando..." : "Entrar"}
+      </Botao>
       <p>
         Não tem conta? <Link href="/cadastro">Cadastre-se</Link>
       </p>

@@ -1,0 +1,51 @@
+.detalhe {
+  max-width: 640px;
+  padding: 1.5rem;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+}
+
+.modalidade {
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cor-principal-escura);
+}
+
+.detalhe h1 {
+  margin: 0.2rem 0 1.25rem;
+}
+
+.dados {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.dados dt {
+  font-size: 0.85rem;
+  color: var(--cor-texto-suave);
+}
+
+.dados dd {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.selo {
+  margin-left: 0.5rem;
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+  background: #fff0e6;
+  color: #a3400a;
+  font-size: 0.8rem;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}

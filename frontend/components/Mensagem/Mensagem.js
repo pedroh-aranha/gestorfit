@@ -1,6 +1,6 @@
 import styles from "./Mensagem.module.css";
 
-// tipo: "erro", "sucesso" ou "info".
+// "erro", "sucesso" ou "info".
 export default function Mensagem({ tipo = "info", children }) {
   if (!children) return null;
   return (
