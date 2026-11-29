@@ -1,80 +1,107 @@
-export const modalidades =[
-    {
-      "id": 1,
-      "nome": "Musculação"
-    },
-    {
-      "id": 2,
-      "nome": "Pilates"
-    },
-    {
-      "id": 3,
-      "nome": "CrossFit"
-    },
-    {
-      "id": 4,
-      "nome": "Spinning"
-    }
-  ];
+// Dados de exemplo: os mesmos campos que a API vai devolver depois.
+// Hoje servem de "primeira carga" do banco local (lib/banco-local.js).
 
-  export const turmas = [
+export const modalidades = [
+  { id: 1, nome: "Musculação" },
+  { id: 2, nome: "Pilates" },
+  { id: 3, nome: "CrossFit" },
+  { id: 4, nome: "Spinning" },
+  { id: 5, nome: "Lutas" },
+];
+
+export const turmas = [
   {
-    "id": 1,
-    "modalidadeId": 1, // Musculação
-    "diasemana": "Segunda e Quarta",
-    "horario": "07:00 - 08:00",
-    "instrutor": "Roberto Alves",
-    "vagas": 15,
-    "status": "Ativa",
+    id: 1,
+    nome: "Musculação manhã",
+    professor: "Roberto Alves",
+    dias_semana: "seg,qua,sex",
+    horario: "07:00",
+    vagas: 15,
+    nivel: "iniciante",
+    modalidade_id: 1,
+    modalidade: "Musculação",
   },
   {
-    "id": 2,
-    "modalidadeId": 2, // Pilates
-    "diasemana": "Terça e Quinta",
-    "horario": "18:30 - 19:30",
-    "instrutor": "Juliana Costa",
-    "vagas": 10,
-    "status": "Ativa",
+    id: 2,
+    nome: "Pilates manhã",
+    professor: "Carla Mendes",
+    dias_semana: "seg,qua,sex",
+    horario: "08:30",
+    vagas: 3,
+    nivel: "iniciante",
+    modalidade_id: 2,
+    modalidade: "Pilates",
   },
   {
-    "id": 3,
-    "modalidadeId": 3, // CrossFit
-    "diasemana": "Segunda, Quarta e Sexta",
-    "horario": "19:00 - 20:00",
-    "instrutor": "Marcos Rocha",
-    "vagas": 0,
-    "status": "Lotada",
+    id: 3,
+    nome: "Pilates noite",
+    professor: "Juliana Costa",
+    dias_semana: "ter,qui",
+    horario: "18:30",
+    vagas: 10,
+    nivel: "intermediario",
+    modalidade_id: 2,
+    modalidade: "Pilates",
   },
   {
-    "id": 4,
-    "modalidadeId": 4, // Spinning
-    "diasemana": "Sábado",
-    "horario": "09:00 - 10:00",
-    "instrutor": "Camila Torres",
-    "vagas": 8,
-    "status": "Ativa",
+    id: 4,
+    nome: "CrossFit pós-trabalho",
+    professor: "Marcos Rocha",
+    dias_semana: "seg,qua,sex",
+    horario: "19:00",
+    vagas: 2,
+    nivel: "avancado",
+    modalidade_id: 3,
+    modalidade: "CrossFit",
+  },
+  {
+    id: 5,
+    nome: "Spinning sábado",
+    professor: "Camila Torres",
+    dias_semana: "sab",
+    horario: "09:00",
+    vagas: 8,
+    nivel: "intermediario",
+    modalidade_id: 4,
+    modalidade: "Spinning",
+  },
+  {
+    id: 6,
+    nome: "Spinning energia",
+    professor: "Camila Torres",
+    dias_semana: "ter,qui",
+    horario: "06:30",
+    vagas: 12,
+    nivel: "iniciante",
+    modalidade_id: 4,
+    modalidade: "Spinning",
+  },
+  {
+    id: 7,
+    nome: "Muay Thai",
+    professor: "Diego Santana",
+    dias_semana: "ter,qui,sab",
+    horario: "20:00",
+    vagas: 1,
+    nivel: "intermediario",
+    modalidade_id: 5,
+    modalidade: "Lutas",
+  },
+  {
+    id: 8,
+    nome: "Musculação noite",
+    professor: "Roberto Alves",
+    dias_semana: "seg,ter,qua,qui,sex",
+    horario: "21:00",
+    vagas: 20,
+    nivel: "avancado",
+    modalidade_id: 1,
+    modalidade: "Musculação",
   },
 ];
 
-  export const usuarios = [
-    {
-      "id": 1,
-      "nome": "Ana Silva",
-      "email": "ana.silva@example.com"
-    },
-    {
-      "id": 2,
-      "nome": "Carlos Oliveira",
-      "email": "carlos.oliveira@example.com"
-    },
-    {
-      "id": 3,
-      "nome": "Fernanda Souza",
-      "email": "fernanda.souza@example.com"
-    },
-    {
-      "id": 4,
-      "nome": "Lucas Mendes",
-      "email": "lucas.mendes@example.com"
-    }
-  ];
+// Só para testar o login no banco local. Na API de verdade, a senha vira hash (bcrypt).
+export const usuarios = [
+  { id: 1, nome: "Ana Silva", email: "ana.silva@example.com", senha: "123456", token: null },
+  { id: 2, nome: "Carlos Oliveira", email: "carlos.oliveira@example.com", senha: "123456", token: null },
+];
