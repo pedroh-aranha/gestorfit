@@ -1,0 +1,71 @@
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  padding: 0.8rem var(--espaco);
+  background: var(--cor-superficie);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.marca {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.marca span {
+  color: var(--cor-principal);
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
+}
+
+.link,
+.ativo {
+  padding: 0.35rem 0;
+  border-bottom: 3px solid transparent;
+  color: var(--cor-texto-suave);
+  font-weight: bold;
+}
+
+.link:hover {
+  color: var(--cor-texto);
+}
+
+.ativo {
+  color: var(--cor-texto);
+  border-bottom-color: var(--cor-principal);
+}
+
+.usuario {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--cor-texto-suave);
+}
+
+.ola {
+  max-width: 12rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sair {
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--raio);
+  border: 1px solid var(--cor-borda);
+  background: transparent;
+  color: var(--cor-texto);
+  font-weight: bold;
+}
+
+.sair:hover {
+  background: var(--cor-borda);
+}
