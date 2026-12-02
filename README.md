@@ -32,7 +32,7 @@ Requisitos: Node.js 20 ou mais novo e npm.
 
 ### Back-end
 
-O código da API fica em outro repositório (`[api-projeto-final](https://github.com/pedroh-aranha/api-projeto-final)`).
+O código da API fica em outro repositório ([api-projeto-final](https://github.com/pedroh-aranha/api-projeto-final)).
 
 ## Publicação
 
